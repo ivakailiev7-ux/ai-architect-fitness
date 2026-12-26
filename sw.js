@@ -1,5 +1,7 @@
-const CACHE = 'prime-physique-v19-dashboard';
-const ASSETS = ['./index.html', './manifest.json', './icon-192.png', './icon-512.png'];
+const CACHE = 'prime-physique-v20-sunrise';
+const ASSETS = ['./index.html', './app.css', './home.js', './figure/figure.js', './figure/body.json', './figure/body-normal.jpg', './figure/body-light.jpg', './figure/body-id.png',
+  './fonts/sofia-sans-cyrillic-wght-normal.woff2', './fonts/sofia-sans-latin-wght-normal.woff2', './fonts/sofia-sans-extra-condensed-cyrillic-wght-normal.woff2', './fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2',
+  './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(
